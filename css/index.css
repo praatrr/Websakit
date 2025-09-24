@@ -1,0 +1,62 @@
+/* Prototype Section */
+.prototype {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f3f4f6;
+}
+
+.prototype h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #4F46E5;
+}
+
+.prototype p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.proto-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.proto-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.proto-card:hover {
+  transform: translateY(-5px);
+}
+
+.proto-card h3 {
+  margin-bottom: 10px;
+  color: #4F46E5;
+}
+
+.proto-card p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.proto-card .btn {
+  display: inline-block;
+  background: #4F46E5;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.proto-card .btn:hover {
+  background: #3730A3;
+}

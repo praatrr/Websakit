@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Websakit - Upload Tugas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Navbar -->
+ <nav>
+  <div class="logo">
+    <img src="img/logo.png" alt="Logo Websakit">
+    <h1>Websakit</h1>
+  </div>
+  <div class="menu">
+    <a href="index.html">Beranda</a>
+    <a href="materi.html">Materi</a>
+    <a href="tugas.html" class="active">Tugas</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="login.html">Login</a>
+  </div>
+</nav>
+
+
+  <!-- Header -->
+  <header class="hero small">
+    <h2>Upload Tugas</h2>
+    <p>Kumpulkan tugasmu dengan mudah melalui form berikut.</p>
+  </header>
+
+  <!-- Form Upload -->
+  <section class="upload-container">
+    <div class="upload-card">
+      <h3>Kirim Tugas Anda</h3>
+      <p class="desc">Isi form berikut dengan benar lalu upload file tugas.</p>
+      <form class="upload-form">
+        <label>Nama Lengkap</label>
+        <input type="text" placeholder="Masukkan nama lengkap" required>
+
+        <label>Kelas</label>
+        <select required>
+          <option value="">Pilih Kelas</option>
+          <option>X.1</option>
+          <option>X.2</option>
+          <option>X.3</option>
+          <option>XI.1 IPA</option>
+          <option>XI.1 IPS</option>
+          <option>XI.2 IPA</option>
+          <option>XI.2 IPS</option>
+        </select>
+
+        <label>Mata Pelajaran</label>
+        <select required>
+          <option value="">Pilih Mapel</option>
+          <option>Matematika</option>
+          <option>Bahasa Indonesia</option>
+          <option>Bahasa Inggris</option>
+          <option>IPA</option>
+          <option>IPS</option>
+        </select>
+
+        <label>Upload File Tugas</label>
+        <input type="file" id="fileInput" accept=".pdf,.doc,.docx,.jpg,.png" required>
+        <p id="fileName">Belum ada file dipilih</p>
+
+        <button type="submit">📤 Upload Tugas</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Websakit | Kami tahu kamu cuma scroll sampai bawah.</p>
+  </footer>
+</body>
+</html>
